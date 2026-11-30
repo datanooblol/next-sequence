@@ -22,6 +22,7 @@ classifiers = [
     "Typing :: Typed",
 ]
 dependencies = [
+    "scipy>=1.18.1",
     # Keep this generic: the end user's environment decides CPU vs CUDA vs MPS build.
     # 2.2 is the oldest torch with Python 3.12 wheels; the test suite passes on it.
     "torch>=2.2",
